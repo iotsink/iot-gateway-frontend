@@ -1,0 +1,73 @@
+// ============================================
+// IoT Gateway - Sci-fi Dark Theme Variables
+// ============================================
+
+// Base colors
+$bg-deepest: #050a18;
+$bg-base: #0a0e27;
+$bg-card: #111633;
+$bg-card-hover: #161d42;
+$bg-elevated: #1a1f4a;
+$bg-input: #0d1230;
+
+// Border
+$border-base: rgba(255, 255, 255, 0.06);
+$border-light: rgba(255, 255, 255, 0.1);
+$border-glow: rgba(0, 212, 255, 0.3);
+
+// Primary accent - Neon Blue
+$primary: #00d4ff;
+$primary-light: #33ddff;
+$primary-dark: #0099cc;
+$primary-glow: rgba(0, 212, 255, 0.15);
+$primary-glow-strong: rgba(0, 212, 255, 0.4);
+
+// Success - Neon Green
+$success: #00ff88;
+$success-dark: #00cc6a;
+$success-glow: rgba(0, 255, 136, 0.15);
+
+// Warning - Neon Amber
+$warning: #ffb800;
+$warning-dark: #cc9300;
+$warning-glow: rgba(255, 184, 0, 0.15);
+
+// Danger - Neon Red
+$danger: #ff4d6a;
+$danger-dark: #cc3d55;
+$danger-glow: rgba(255, 77, 106, 0.15);
+
+// Info - Neon Purple
+$info: #a855f7;
+$info-dark: #8b3fd9;
+$info-glow: rgba(168, 85, 247, 0.15);
+
+// Text
+$text-primary: #e8ecf4;
+$text-regular: #b0b8cc;
+$text-secondary: #7a8299;
+$text-placeholder: #4a5068;
+$text-disabled: #3a3f55;
+
+// Sidebar
+$sidebar-width: 220px;
+$sidebar-collapsed-width: 64px;
+$sidebar-bg: #080c22;
+
+// Navbar
+$navbar-height: 56px;
+
+// Border radius
+$radius-sm: 6px;
+$radius-md: 10px;
+$radius-lg: 16px;
+
+// Transitions
+$transition-fast: 0.2s ease;
+$transition-base: 0.3s ease;
+$transition-slow: 0.5s ease;
+
+// Shadows
+$shadow-card: 0 4px 24px rgba(0, 0, 0, 0.3);
+$shadow-glow-blue: 0 0 20px rgba(0, 212, 255, 0.15);
+$shadow-glow-green: 0 0 20px rgba(0, 255, 136, 0.15);

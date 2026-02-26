@@ -1,0 +1,12 @@
+/node_modules
+/dist
+/dist.zip
+/dist.tar.gz
+/dist.tar.bz2
+/dist.tar.xz
+/dist.tar.lzma
+/dist.tar.lz
+/dist.tar.lzo
+/dist.tar.lzh
+/dist.tar.lzh
+.env

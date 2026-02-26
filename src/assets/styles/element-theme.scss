@@ -1,0 +1,48 @@
+@forward "element-plus/theme-chalk/src/common/var" with (
+  $colors: (
+    "primary": (
+      "base": #00d4ff,
+    ),
+    "success": (
+      "base": #00ff88,
+    ),
+    "warning": (
+      "base": #ffb800,
+    ),
+    "danger": (
+      "base": #ff4d6a,
+    ),
+    "info": (
+      "base": #a855f7,
+    ),
+  ),
+  $bg-color: (
+    "": #111633,
+    "page": #0a0e27,
+    "overlay": #1a1f4a,
+  ),
+  $text-color: (
+    "primary": #e8ecf4,
+    "regular": #b0b8cc,
+    "secondary": #7a8299,
+    "placeholder": #4a5068,
+    "disabled": #3a3f55,
+  ),
+  $border-color: (
+    "": rgba(255, 255, 255, 0.1),
+    "light": rgba(255, 255, 255, 0.06),
+    "lighter": rgba(255, 255, 255, 0.04),
+    "extra-light": rgba(255, 255, 255, 0.02),
+    "dark": rgba(255, 255, 255, 0.15),
+    "darker": rgba(255, 255, 255, 0.2),
+  ),
+  $fill-color: (
+    "": #1a1f4a,
+    "light": #161d42,
+    "lighter": #111633,
+    "extra-light": #0d1230,
+    "dark": #1e2555,
+    "darker": #232b60,
+    "blank": #0a0e27,
+  ),
+);
